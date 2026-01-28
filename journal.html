@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Write Entry</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Write Entry</h1>
+            <button id="themeToggle" class="theme-toggle" aria-label="Toggle Dark Mode">◑</button>
+        </header>
+
+        <div class="card">
+            <div class="meta-info">
+                <span id="displayDate" class="meta-tag">...</span>
+                <span id="displayTime" class="meta-tag">...</span>
+                <span id="displaySection" class="meta-tag" style="font-weight:bold">...</span>
+            </div>
+
+            <form id="journalForm">
+                <textarea id="entryText" placeholder="Start writing here..." required></textarea>
+                <button type="submit" id="saveBtn" class="action-btn save-btn">Save Entry</button>
+            </form>
+            
+            <div id="statusMessage"></div>
+            <a href="index.html" class="back-link">← Back to Home</a>
+        </div>
+    </div>
+
+    <script src="js/sync.js"></script>
+    <script src="js/journal.js"></script>
+</body>
+</html>
